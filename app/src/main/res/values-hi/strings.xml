@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mm_start">प्रारंभ</string>
+    <string name="mm_highScores">उच्च अंक</string>
+    <string name="mm_help">सहायता</string>
+    <string name="mm_configLand">प्रस्थान द्वार</string>
+    <string name="mm_exitLand">"गमन करना "</string>
+    <string name="stat_totalMoves">चलाना</string>
+    <string name="stat_totalHits">जहाज टकराए</string>
+    <string name="stat_boatsLeft">जहाज़ चले गए</string>
+    <string name="victory">विजय</string>
+    <string name="game_dificulty">संकट</string>
+    <string name="game_name">नाम</string>
+    <string name="game_continue">जारी रहना</string>
+    <string name="game_return">लौटना</string>
+    <string name="config_lang">भाषा:</string>
+    <string name="config_music">संगीत</string>
+    <string name="config_sound">आवाज़</string>
+    <string name="config_return">लौटना</string>
+    <string name="diaTop5">आप शीर्ष 5 में आ गए हैं</string>
+    <string name="diaAccept">लेना</string>
+    <string name="diaShare">बँटना</string>
+    <string name="diaVictory">आप जीत गए</string>
+    <string name="diaHits">जहाज टकराए</string>
+    <string name="diaMoves">चलाना</string>
+    <string name="help_explanationButtons">↩️ -> मुख्य मेनू पर वापस जाएँ \n
+🔄 -> डैशबोर्ड रीसेट करें</string>
+    <string name="popup_title">अब खेल रहे हैं:</string>
+    <string name="popup_back">लौटना</string>
+    <string name="select_ok">ठीक है</string>
+    <string name="select_back">लौटना</string>
+    <string name="select_toast">कोई आकार नहीं चुना गया</string>
+    <string name="diaRestart">पुनर्प्रारंभ करें</string>
+    <string name="diaLeave">गमन करना</string>
+    <string name="mm_name">अब खेल रहे हैं:</string>
+    <string name="help_howtoplay">नियम</string>
+    <string name="help_gameplay">प्रक्रिया</string>
+    <string name="help_explanation">
+        खेल में बोर्ड पर सभी जहाजों को गिराना शामिल है। \n
+        बोर्ड पर यादृच्छिक संख्या में जहाज बनाए जाएंगे।\n
+        किसी वर्ग पर क्लिक करने से चाल चलेगी।\n
+        यदि चयनित वर्ग में कोई जहाज है, तो उसे हटा दिया जाएगा और हिट हो जाएगा।\n
+        जीतने के लिए सभी जहाजों को गिराना होगा।\n
+    </string>
+    <string name="help_buttons">नियम</string>
+    <string name="popup_help">नियम</string>
+    <string name="select_desc">नियम</string>
+</resources>

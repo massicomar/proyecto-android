@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mm_start">Comenzar</string>
+    <string name="mm_highScores">Estadisticas</string>
+    <string name="mm_help">Ayuda</string>
+    <string name="mm_exitLand">Salir</string>
+    <string name="mm_toastPlayerName">Se debe ingresar un nombre para el jugador.</string>
+    <string name="stat_totalMoves">Movimientos</string>
+    <string name="stat_totalHits">Aciertos</string>
+    <string name="stat_boatsLeft">Barcos Restantes</string>
+    <string name="config_return">Volver</string>
+    <string name="config_sound">Sonido</string>
+    <string name="config_music">Música</string>
+    <string name="config_lang">Idioma:</string>
+    <string name="game_return">Volver</string>
+    <string name="game_continue">Continuar</string>
+    <string name="game_name">Nombre:</string>
+    <string name="victory">¡GANASTE!</string>
+    <string name="game_dificulty">Dificultad</string>
+    <string name="mm_configLand">Configuración</string>
+    <string name="help_explanationButtons">↩️ -> Regresa al menú principal.\n🔄 -> Reinicia el tablero</string>
+    <string name="help_credits">Créditos</string>
+    <string name="developers">Desarrollada por:\nMassimo Laurini\nLuca Pagnossin</string>
+    <string name="popup_title">"Partida de "</string>
+    <string name="popup_back">Volver a la pantalla Principal</string>
+    <string name="popup_help">Ayuda</string>
+    <string name="select_desc">Seleccione el tipo de grilla</string>
+    <string name="select_ok">ACEPTAR</string>
+    <string name="select_back">VOLVER</string>
+    <string name="select_toast">No se ha seleccionado ninguna grilla</string>
+    <string name="diaRestart">REINICIAR</string>
+    <string name="diaLeave">IR AL MENU</string>
+    <string name="diaAccept">ACEPTAR</string>
+    <string name="diaShare">COMPARTIR</string>
+    <string name="diaVictory">¡Victoria!</string>
+    <string name="diaHits">Aciertos</string>
+    <string name="diaMoves">Movimientos</string>
+    <string name="diaTop5">¡Entraste al Top 5!</string>
+    <string name="help_howtoplay">Cómo se juega:</string>
+    <string name="help_gameplay">Mecanicas del juego</string>
+    <string name="mm_name">Nombre del Jugador</string>
+    <string name="imTop5">¡Soy Top 5 en el videojuego Batalla Naval!</string>
+    <string name="help_explanation">
+        El juego consiste en derribar todos los barcos del tablero.\n
+        Se generará una cantidad aleatoria de barcos a lo largo de todo el tablero.\n
+        Al presionar en una casilla se realizará un movimiento.\n
+        Si en la casilla seleccionada hay un barco, este se eliminará y se producirá un acierto.\n
+        Se deben derribar todos los barcos para ganar.</string>
+    <string name="help_buttons">Botones</string>
+</resources>

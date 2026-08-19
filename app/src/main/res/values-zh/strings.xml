@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mm_start">开始</string>
+    <string name="mm_highScores">统计数据</string>
+    <string name="mm_help">帮助</string>
+    <string name="mm_configLand">设置</string>
+    <string name="mm_exitLand">出口</string>
+    <string name="stat_totalMoves">动作</string>
+    <string name="stat_totalHits">成功</string>
+    <string name="stat_boatsLeft">剩余船舶</string>
+    <string name="victory">你赢了！</string>
+    <string name="game_dificulty">困难</string>
+    <string name="game_name">名字</string>
+    <string name="game_continue">继续</string>
+    <string name="game_return">退回</string>
+    <string name="config_return">退回</string>
+    <string name="config_lang">语:</string>
+    <string name="config_music">音乐</string>
+    <string name="config_sound">音</string>
+    <string name="diaRestart">重启</string>
+    <string name="diaLeave">出口</string>
+    <string name="popup_help">帮助</string>
+    <string name="select_desc">网格大小</string>
+    <string name="select_ok">继续</string>
+    <string name="select_back">出口</string>
+    <string name="diaVictory">分享</string>
+    <string name="diaHits">成功</string>
+    <string name="diaMoves">动作</string>
+    <string name="diaAccept">继续</string>
+    <string name="diaTop5">继续</string>
+    <string name="mm_name">球员姓名</string>
+    <string name="help_explanationButtons">
+        ↩️ -> 返回主菜单\n
+        🔄 -> 重置仪表盘
+    </string>
+    <string name="popup_title">"球员姓名: "</string>
+    <string name="popup_back">出口</string>
+    <string name="select_toast">没有选择网格</string>
+    <string name="diaShare">分享</string>
+    <string name="help_explanation">
+        游戏内容是击倒棋盘上的所有船只\n
+        整个棋盘上将生成随机数量的船只\n
+        点击一个方格即可移动\n
+        如果所选方格中有舰船，则会将其消灭并进行打击\n
+        必须击落所有舰船才能获胜\n
+    </string>
+    <string name="help_buttons">按钮</string>
+    <string name="help_howtoplay">规则</string>
+    <string name="help_gameplay">力学</string>
+</resources>

@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".GameActivity">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        app:title="@string/popup_title"
+        app:titleTextColor="@color/white"
+        android:background="#2C2C2C"
+        android:elevation="2dp"
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+    <!-- Fondo de menu estadisticas -->
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/grey"
+
+        app:layout_constraintBottom_toTopOf="@+id/guideline2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+    <!-- Fondo de menu botones-->
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+
+        android:background="@color/grey"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/guideline3" />
+    <!-- Fondo de grilla-->
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/bgvert"
+        android:elevation="-1dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <!-- Grilla con botones de juego-->
+    <TableLayout
+        android:id="@+id/grilla"
+        android:layout_width="320dp"
+        android:layout_height="wrap_content"
+        android:background="#888888"
+        android:gravity="center"
+        android:orientation="horizontal"
+
+        android:shrinkColumns="*"
+        android:stretchColumns="*"
+
+        android:layout_marginBottom="15dp"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintBottom_toTopOf="@id/guideline3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/guideline2">
+    </TableLayout>
+
+
+    <!-- Menu de estadisticas-->
+
+    <!-- Menu: movimientos-->
+    <ImageView
+        android:elevation="2dp"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="2dp"
+        android:layout_marginBottom="4dp"
+
+        android:id="@+id/sqrMovimientos"
+
+        android:padding="0.5dp"
+        android:scaleType="fitXY"
+        android:background="@drawable/rounded_square"
+        app:layout_constraintBottom_toTopOf="@+id/guideline2"
+        app:layout_constraintEnd_toStartOf="@+id/guideline"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar" />
+    <ImageView
+        android:src="@drawable/radar"
+        android:id="@+id/radar"
+        android:elevation="2dp"
+        android:layout_marginBottom="12dp"
+        android:layout_marginStart="12dp"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        app:layout_constraintBottom_toBottomOf="@id/sqrMovimientos"
+        app:layout_constraintStart_toStartOf="@id/sqrMovimientos"
+        />
+    <TextView
+        android:id="@+id/movimientos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="@string/stat_totalMoves"
+        android:textColor="@color/white"
+        android:elevation="2dp"
+        app:layout_constraintEnd_toStartOf="@+id/guideline"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/sqrMovimientos"/>
+    <TextView
+        android:text="@string/stat_defaultNum"
+        android:id="@+id/txMovimientos"
+
+        android:textColor="@color/white"
+        android:textSize="25sp"
+        android:elevation="2dp"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@id/sqrMovimientos"
+        app:layout_constraintEnd_toEndOf="@id/sqrMovimientos"
+        app:layout_constraintStart_toEndOf="@id/radar"
+        app:layout_constraintTop_toBottomOf="@id/movimientos"
+        />
+    <!-- Menu: aciertos-->
+    <ImageView
+        android:src="@drawable/rounded_square"
+        android:layout_marginBottom="4dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginEnd="2dp"
+        android:padding="0.5dp"
+        android:scaleType="fitXY"
+
+        android:id="@+id/sqrAciertos"
+
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/guideline2"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintEnd_toStartOf="@id/guideline4"
+        app:layout_constraintStart_toEndOf="@id/guideline"
+        />
+    <ImageView
+        android:src="@drawable/gauge"
+        android:id="@+id/gauge"
+        android:layout_marginBottom="12dp"
+        android:layout_marginStart="12dp"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        app:layout_constraintBottom_toBottomOf="@id/sqrAciertos"
+        app:layout_constraintStart_toStartOf="@id/sqrAciertos" />
+    <TextView
+        android:id="@+id/aciertos"
+        android:text="@string/stat_totalHits"
+        android:textColor="@color/white"
+        android:layout_marginTop="15dp"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toStartOf="@+id/guideline4"
+        app:layout_constraintStart_toStartOf="@+id/guideline"
+        app:layout_constraintTop_toTopOf="@id/sqrAciertos" />
+    <TextView
+        android:text="@string/stat_defaultNum"
+        android:id="@+id/txBarcos"
+
+        android:textColor="@color/white"
+        android:textSize="25sp"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@id/sqrAciertos"
+        app:layout_constraintEnd_toEndOf="@id/sqrAciertos"
+        app:layout_constraintStart_toEndOf="@id/gauge"
+        app:layout_constraintTop_toBottomOf="@id/aciertos" />
+    <!-- Menu: restantes-->
+    <ImageView
+        android:src="@drawable/rounded_square"
+        android:layout_marginBottom="4dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginEnd="2dp"
+        android:padding="0.5dp"
+        android:scaleType="fitXY"
+
+        android:id="@+id/sqrResto"
+
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/guideline2"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/guideline4"
+        />
+    <ImageView
+        android:src="@drawable/reader"
+        android:id="@+id/reader"
+        android:layout_marginBottom="12dp"
+        android:layout_marginStart="12dp"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        app:layout_constraintBottom_toBottomOf="@id/sqrResto"
+        app:layout_constraintStart_toStartOf="@id/sqrResto"
+        />
+    <TextView
+        android:text="@string/stat_boatsLeft"
+        android:textColor="@color/white"
+        android:layout_marginTop="15dp"
+        android:id="@+id/resto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/guideline4"
+        app:layout_constraintTop_toTopOf="@id/sqrResto" />
+    <TextView
+        android:text="@string/stat_defaultNum"
+        android:id="@+id/txResto"
+
+        android:textColor="@color/white"
+        android:textSize="25sp"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@id/sqrResto"
+        app:layout_constraintEnd_toEndOf="@id/sqrResto"
+        app:layout_constraintStart_toEndOf="@id/reader"
+        app:layout_constraintTop_toBottomOf="@id/resto" />
+
+
+    <!-- Menu de botones: salir, restart, ayuda-->
+    <Button
+        app:backgroundTint="@null"
+        style="@style/BotonJuego"
+        android:onClick="salir"
+        android:text="@string/button_exit"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/guideline"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/guideline3" />
+    <Button
+        style="@style/BotonJuego"
+        android:onClick="gotoHelp"
+        android:text="@string/button_help"
+        app:backgroundTint="@null"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/guideline"
+        app:layout_constraintEnd_toStartOf="@id/guideline4"
+        app:layout_constraintTop_toTopOf="@id/guideline3"
+        />
+    <Button
+        style="@style/BotonJuego"
+        android:onClick="reiniciarJuego"
+        android:text="@string/button_restart"
+        app:backgroundTint="@null"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/guideline4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/guideline3" />
+
+    <!-- Reloj -->
+    <TextView
+        android:id="@+id/reloj"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:background="@drawable/rounded_square"
+        android:elevation="2dp"
+        android:text="⏱️   —"
+        android:textColor="@color/white"
+        android:paddingStart="7dp"
+        android:paddingTop="4dp"
+        app:layout_constraintBottom_toTopOf="@id/guideline3"
+        app:layout_constraintEnd_toStartOf="@+id/guideline4"
+        app:layout_constraintStart_toEndOf="@id/guideline" />
+
+    <!-- Guidelines del layout -->
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.33" />
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.25" />
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.85" />
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.67" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

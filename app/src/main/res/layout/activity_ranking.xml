@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RankingActivity">
+
+    <!-- Imagen de fondo -->
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/bgvert"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!--
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/rounded_square"/> -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/rankingTitle"
+        android:text="RANKING"
+        android:textSize="50dp"
+        android:padding="5dp"
+        android:textColor="@color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/rankingTable"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/rankingTitle"
+        android:padding="20dp"
+        android:background="@drawable/rounded_square"
+        android:columnCount="4">
+
+        <!-- <TextView
+            android:theme="@style/rankingText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="POSICIÓN"
+            android:textStyle="bold"/> -->
+        <TextView
+            android:theme="@style/rankingText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="NOMBRE"
+            android:textStyle="bold"/>
+        <TextView
+            android:theme="@style/rankingText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ACIERTOS"
+            android:textStyle="bold"/>
+        <TextView
+            android:theme="@style/rankingText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MOVIMIENTOS"
+            android:textStyle="bold"/>
+        <TextView
+            android:theme="@style/rankingText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PUNTAJE"
+            android:textStyle="bold"/>
+
+    </GridLayout>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/button"
+        app:layout_constraintTop_toBottomOf="@id/rankingTable"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:onClick="exitRanking"
+        android:text="@string/button_exit"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

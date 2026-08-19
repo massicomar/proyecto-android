@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mm_start">Spiel</string>
+    <string name="mm_highScores">Highscores</string>
+    <string name="mm_help">Hilfen</string>
+    <string name="mm_exitLand">Stiege</string>
+    <string name="stat_totalMoves">Spielzüge</string>
+    <string name="stat_totalHits">Versunken Schiffe</string>
+    <string name="stat_boatsLeft">Übrige Schiffe</string>
+    <string name="mm_configLand">Konfiguration</string>
+    <string name="victory">SIEG!</string>
+    <string name="game_dificulty">Schwulität</string>
+    <string name="game_name">Name:</string>
+    <string name="game_continue">Fortfahren</string>
+    <string name="game_return">Return</string>
+    <string name="config_return">Return</string>
+    <string name="config_lang">Sprache:</string>
+    <string name="config_music">Musik</string>
+    <string name="config_sound">Klingen</string>
+    <string name="help_gameplay">Regeln</string>
+    <string name="help_explanation">
+        Das Spiel besteht darin, alle Schiffe auf dem Spielfeld umzuwerfen.\n
+        Eine zufällige Anzahl von Schiffen wird auf dem Spielfeld generiert.\n
+        Ein Klick auf ein Feld führt einen Zug aus.\n
+        Befindet sich ein Schiff auf dem ausgewählten Feld, wird es entfernt und ein Treffer erzielt.\n
+        Um zu gewinnen, müssen alle Schiffe umgeworfen werden.\n
+    </string>
+    <string name="help_buttons">Schaltflächen</string>
+    <string name="help_explanationButtons">
+        ↩️ -> Zurück zum Hauptmenü \n
+        🔄 -> Dashboard zurücksetzen
+    </string>
+    <string name="select_toast">Sie haben kein Raster ausgewählt</string>
+    <string name="diaRestart">NEUSTARTE</string>
+    <string name="diaLeave">GEHE ZUM MENÜ</string>
+    <string name="diaAccept">OK</string>
+    <string name="diaShare">TEIL</string>
+    <string name="diaVictory">Du hast gewonnen!!</string>
+    <string name="diaHits">Versunken Schiffe</string>
+    <string name="diaMoves">Spielzüge</string>
+    <string name="select_desc">Rastertyp auswählen</string>
+    <string name="select_ok">OK</string>
+    <string name="select_back">VERLASSEN</string>
+    <string name="popup_back">Verlassen</string>
+    <string name="popup_help">Hilfen</string>
+    <string name="help_howtoplay">Spielanleitung:</string>
+    <string name="popup_title">Jetzt läuft:</string>
+    <string name="diaTop5">Du bist Top 5!</string>
+    <string name="mm_name">Name des Spielers</string>
+</resources>

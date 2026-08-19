@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SettingsActivity">
+
+    <!-- Fondo de imagen-->
+    <ImageView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/bghori"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <!-- Fondo de menu-->
+    <ImageView
+        android:id="@+id/menu"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="25dp"
+        android:layout_marginVertical="20dp"
+        android:background="@drawable/rounded_square"
+        app:layout_constraintBottom_toTopOf="@id/guideline6"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/guideline5"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Titulo-->
+    <ImageView
+        android:layout_width="0dp"
+        android:padding="25dp"
+        android:layout_height="wrap_content"
+        android:src="@drawable/title"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/guideline5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Menu de acciones-->
+    <!-- Idioma-->
+    <TextView
+        android:id="@+id/lang"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="20dp"
+        android:paddingVertical="15dp"
+        android:text="@string/config_lang"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+
+        app:layout_constraintEnd_toEndOf="@id/menu"
+        app:layout_constraintStart_toStartOf="@id/menu"
+        app:layout_constraintTop_toTopOf="@id/menu" />
+    <Button
+        android:id="@+id/es"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+
+        android:background="@android:color/transparent"
+        android:onClick="cambiarIdioma"
+        android:text="🇦🇷"
+        app:layout_constraintBottom_toTopOf="@id/fr"
+        app:layout_constraintEnd_toStartOf="@id/en"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="@id/menu"
+        app:layout_constraintTop_toBottomOf="@id/lang" />
+    <Button
+        android:id="@+id/en"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+
+        android:background="@android:color/transparent"
+        android:onClick="cambiarIdioma"
+        android:text="🇬🇧"
+        app:layout_constraintBottom_toTopOf="@id/hi"
+        app:layout_constraintEnd_toStartOf="@id/de"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/es"
+        app:layout_constraintTop_toBottomOf="@id/lang" />
+    <Button
+        android:id="@+id/de"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:onClick="cambiarIdioma"
+        android:text="🇩🇪"
+        app:layout_constraintBottom_toTopOf="@id/zh"
+        app:layout_constraintEnd_toEndOf="@id/menu"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/en"
+        app:layout_constraintTop_toBottomOf="@id/lang" />
+    <Button
+        android:id="@+id/fr"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:onClick="cambiarIdioma"
+        android:text="🇫🇷"
+        app:layout_constraintBottom_toTopOf="@id/guidelineHori3"
+
+        app:layout_constraintEnd_toStartOf="@id/hi"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="@id/menu"
+        app:layout_constraintTop_toBottomOf="@id/es" />
+    <Button
+        android:id="@+id/hi"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:onClick="cambiarIdioma"
+        android:text="🇮🇳"
+        app:layout_constraintBottom_toTopOf="@id/guidelineHori3"
+
+        app:layout_constraintEnd_toStartOf="@id/zh"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/fr"
+        app:layout_constraintTop_toBottomOf="@id/en" />
+    <Button
+        android:id="@+id/zh"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        android:onClick="cambiarIdioma"
+        android:text="🇹🇼"
+        app:layout_constraintBottom_toTopOf="@id/guidelineHori3"
+
+        app:layout_constraintEnd_toEndOf="@id/menu"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/hi"
+        app:layout_constraintTop_toBottomOf="@id/de" />
+
+    <!-- Musica y Sonido-->
+    <TextView
+        android:id="@+id/txSonido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="10dp"
+        android:paddingVertical="15dp"
+        android:text="@string/config_sound"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+
+        app:layout_constraintEnd_toStartOf="@id/guideline7"
+        app:layout_constraintStart_toStartOf="@id/menu"
+        app:layout_constraintTop_toBottomOf="@id/guidelineHori3" />
+    <Button
+        android:id="@+id/btSonido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/grey"
+        android:onClick="toggleSonido"
+
+        android:text="@string/config_soundOn"
+        app:layout_constraintEnd_toStartOf="@id/guideline7"
+        app:layout_constraintStart_toStartOf="@id/menu"
+        app:layout_constraintTop_toBottomOf="@id/txSonido" />
+    <TextView
+        android:id="@+id/txMusica"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="10dp"
+        android:paddingVertical="15dp"
+        android:text="@string/config_music"
+        android:textColor="@color/white"
+
+        android:textSize="18sp"
+
+        app:layout_constraintEnd_toEndOf="@id/menu"
+        app:layout_constraintStart_toEndOf="@id/guideline7"
+        app:layout_constraintTop_toBottomOf="@id/guidelineHori3" />
+    <Button
+        android:id="@+id/btMusica"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/grey"
+        android:onClick="toggleMusica"
+
+        android:text="@string/config_soundOff"
+        app:layout_constraintEnd_toEndOf="@id/menu"
+        app:layout_constraintStart_toEndOf="@id/guideline7"
+        app:layout_constraintTop_toBottomOf="@id/txMusica" />
+
+    <!-- Botones config y salir-->
+    <Button
+        android:id="@+id/btConfig"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="7dp"
+        android:background="@drawable/rounded_square"
+        android:onClick="aceptar"
+        android:text="@string/config_accept"
+        app:backgroundTint="@null"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btSalir"
+        app:layout_constraintStart_toEndOf="@id/guideline5"
+        app:layout_constraintTop_toBottomOf="@id/guideline6" />
+    <Button
+        android:id="@+id/btSalir"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="7dp"
+        android:background="@drawable/rounded_square"
+        android:onClick="cancelar"
+        android:text="@string/config_cancel"
+        app:backgroundTint="@null"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btConfig"
+        app:layout_constraintTop_toBottomOf="@id/guideline6" />
+
+
+    <!-- Guidelines del Layout-->
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.6" />
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.8" />
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.8" />
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineHori3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.4" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

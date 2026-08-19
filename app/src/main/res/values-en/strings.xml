@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mm_start">Start Game</string>
+    <string name="mm_highScores">Highscores</string>
+    <string name="mm_help">Help</string>
+    <string name="mm_exitLand">Exit</string>
+    <string name="mm_toastPlayerName">A name for the player must be inserted.</string>
+    <string name="stat_totalMoves">Moves made</string>
+    <string name="stat_totalHits">Ships hit</string>
+    <string name="stat_boatsLeft">Ships remaining</string>
+    <string name="victory">YOU\'VE WON!</string>
+    <string name="game_dificulty">Difficulty</string>
+    <string name="mm_configLand">Settings</string>
+    <string name="game_name">Name:</string>
+    <string name="game_continue">Continue</string>
+    <string name="game_return">Return</string>
+    <string name="config_lang">Language:</string>
+    <string name="config_music">Music</string>
+    <string name="config_sound">Sound</string>
+    <string name="config_return">Return</string>
+    <string name="mm_name">Player\'s Name</string>
+    <string name="help_howtoplay">How to Play:</string>
+    <string name="help_gameplay">Game mechanics</string>
+    <string name="developers">Developed by:\nMassimo Laurini\nLuca Pagnossin</string>
+    <string name="popup_title">"Playing: "</string>
+    <string name="popup_back">Return to main menu</string>
+    <string name="popup_help">Help</string>
+    <string name="help_explanation">
+        The game consists on hitting every ship on the board.\n
+        A random set of ships will be generated, all across the board.\n
+        Upon pressing a square, a movement will be made.\n
+        If the square pressed has a ship, it\'ll be eliminated and will count as a right move.\n
+        All ships must be hit to win The Game.\n
+    </string>
+    <string name="help_buttons">Buttons</string>
+    <string name="help_explanationButtons">↩️ -> Takes you to main menu\n🔄 -> Restarts the board</string>
+    <string name="select_desc">Select grid size</string>
+    <string name="select_ok">ACCEPT</string>
+    <string name="select_back">RETURN</string>
+    <string name="select_toast">No grid has been selected</string>
+    <string name="diaRestart">RESTART</string>
+    <string name="diaLeave">GO TO MENU</string>
+    <string name="diaAccept">ACCEPT</string>
+    <string name="diaShare">SHARE SCORE</string>
+    <string name="diaVictory">You\'ve won!</string>
+    <string name="diaHits">Hits</string>
+    <string name="diaMoves">Moves</string>
+    <string name="diaTop5">You\'ve made it to Top 5!</string>
+    <string name="imTop5">I\'m Top 5 on the game Batalla Naval!</string>
+    <string name="help_credits">Credits</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mm_start">Commencer</string>
+    <string name="mm_highScores">Statistiques</string>
+    <string name="mm_help">Aide</string>
+    <string name="mm_configLand">Configuration</string>
+    <string name="mm_exitLand">Partir</string>
+    <string name="stat_totalMoves">Mouvements</string>
+    <string name="stat_totalHits">Succès</string>
+    <string name="stat_boatsLeft">Navires restants</string>
+    <string name="victory">VICTOIRE!</string>
+    <string name="game_dificulty">Difficulté</string>
+    <string name="game_name">Nom:</string>
+    <string name="game_continue">Continuer</string>
+    <string name="game_return">Retour</string>
+    <string name="config_lang">Langage:</string>
+    <string name="config_music">Musique</string>
+    <string name="config_sound">Son</string>
+    <string name="config_return">Retour</string>
+    <string name="help_gameplay">Mécanismes de jeu</string>
+    <string name="help_explanation">
+        Le jeu consiste à détruire tous les navires du plateau.\n
+        Un nombre aléatoire de navires est généré sur le plateau.\n
+        Cliquer sur une case permet de se déplacer.\n
+        Si un navire se trouve dans la case sélectionnée, il est retiré et une touche est portée.\n
+        Tous les navires doivent être détruits pour gagner.\n
+    </string>
+    <string name="help_buttons">Boutons</string>
+    <string name="help_explanationButtons">
+        ↩️ -> Retour au menu principal \n
+        🔄 -> Réinitialiser le tableau de bord
+    </string>
+    <string name="diaShare">PARTAGER</string>
+    <string name="diaVictory">Tu gagnes!</string>
+    <string name="diaHits">Succès</string>
+    <string name="diaMoves">Mouvements</string>
+    <string name="diaTop5">Tu es dans le Top 5!</string>
+    <string name="select_toast">je n\'ai pas choisi de type</string>
+    <string name="diaRestart">RECOMMENCER</string>
+    <string name="diaLeave">ALLER AU MENU</string>
+    <string name="diaAccept">ACCEPTER</string>
+    <string name="popup_title">"Jeu de "</string>
+    <string name="popup_back">Retour au menu</string>
+    <string name="popup_help">Aide</string>
+    <string name="select_desc">Choisissez le type de la grille</string>
+    <string name="select_ok">ACCEPTER</string>
+    <string name="select_back">RETOUR</string>
+    <string name="help_howtoplay">Comment jouer:</string>
+    <string name="mm_name">Nom des Joueurs</string>
+</resources>
